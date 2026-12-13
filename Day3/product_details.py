@@ -1,0 +1,12 @@
+name = input("Enter name: ")
+product_name = input("Enter product name: ")
+product_id = input("Enter product ID: ")
+cost = input("Enter cost: ")
+dispatch_status = input("Enter dispatch status: ")
+
+print("\nProduct details:")
+print("Name:", name)
+print("Product name:", product_name)
+print("Product ID:", product_id)
+print("Cost:", cost)
+print("Dispatch status:", dispatch_status)
