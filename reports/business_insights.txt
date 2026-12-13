@@ -1,0 +1,3 @@
+1. Top product by revenue: Laptop (revenue: 165000.00).
+2. Top salesperson by revenue: Asha (revenue: 140000.00).
+3. Highest-revenue region: North (revenue: 116000.00).

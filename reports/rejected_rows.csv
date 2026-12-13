@@ -1,0 +1,4 @@
+Order ID,Date,Salesperson,Region,Product,Quantity,Unit Price,Revenue,Rejection Reason
+ORD009,,Neha,West,Mouse,2,500,1000,Invalid or missing Date
+ORD010,2026-02-04,Asha,East,Laptop,0,55000,0,Quantity must be a positive number
+ORD002,2026-02-05,Rahul,South,Mouse,1,500,500,Duplicate Order ID

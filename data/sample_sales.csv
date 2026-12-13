@@ -1,0 +1,12 @@
+Order ID,Date,Salesperson,Region,Product,Quantity,Unit Price
+ORD001,2026-01-01,Asha,North,Laptop,2,55000
+ORD002,2026-01-01,Rahul,South,Mouse,10,500
+ORD003,2026-01-02,Asha,North,Keyboard,5,1200
+ORD004,2026-01-02,Neha,West,Laptop,1,55000
+ORD005,2026-02-01,Rahul,South,Monitor,3,12000
+ORD006,2026-02-02,Neha,West,Mouse,8,500
+ORD007,2026-02-03,Asha,East,Monitor,2,12000
+ORD008,2026-02-03,Rahul,South,Keyboard,4,1200
+ORD009,invalid-date,Neha,West,Mouse,2,500
+ORD010,2026-02-04,Asha,East,Laptop,0,55000
+ORD002,2026-02-05,Rahul,South,Mouse,1,500
